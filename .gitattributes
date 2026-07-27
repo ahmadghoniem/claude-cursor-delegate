@@ -1,0 +1,7 @@
+# Keep LF in the working tree on every platform. With Windows' default
+# core.autocrlf=true these files check out as CRLF, and vitest/esbuild leaves the
+# stray \r behind when stripping a `#!` shebang — every script with one then fails
+# to transform with "SyntaxError: Invalid or unexpected token".
+* text=auto eol=lf
+*.png binary
+*.gif binary
