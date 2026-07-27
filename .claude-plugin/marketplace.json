@@ -1,8 +1,8 @@
 {
-  "name": "tomas-cursor",
+  "name": "claude-cursor-delegate",
   "owner": {
-    "name": "Tomas Grasl",
-    "url": "https://www.tomasgrasl.cz/"
+    "name": "Ahmed Ghoniem",
+    "url": "https://github.com/ahmadghoniem"
   },
   "plugins": [
     {
