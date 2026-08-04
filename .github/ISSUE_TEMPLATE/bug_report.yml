@@ -39,7 +39,6 @@ body:
     attributes:
       label: OS
       options:
-        - macOS
         - Linux
         - Windows (WSL)
         - Windows (native)
@@ -80,7 +79,7 @@ body:
     id: job-id
     attributes:
       label: Job id (if the failure was inside /cursor:delegate or /cursor:browser)
-      description: From `/cursor:status` — we'll ask for the raw log at `~/.cursor-plugin-cc/jobs/<repo-hash>/logs/<job-id>.ndjson` if needed.
+      description: From `/cursor:status` — we'll ask for the raw log at `~/.ccd/jobs/<repo-hash>/logs/<job-id>.ndjson` if needed.
       placeholder: XUE20Qpnu2
 
   - type: textarea
