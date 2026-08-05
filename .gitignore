@@ -154,3 +154,6 @@ coverage/
 .claude/settings.local.json
 
 tasks/
+
+# graphify analysis output (local tooling artifact)
+graphify-out/
